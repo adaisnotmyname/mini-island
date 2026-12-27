@@ -1,0 +1,17 @@
+# Windows app runtime data
+windows/island_data.json
+windows/__pycache__/
+*.pyc
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/.idea/
+android/build/
+android/app/build/
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+*.iml
+.DS_Store
+Thumbs.db
